@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT MANAGEMENT SYSTEM</title>
+    <link rel="stylesheet" href="static/stud.css">
+</head>
+<body>
+    <div class="container">
+        <h1>STUDENT MANAGEMENT SYSTEM</h1>
+            <div class="dashboard">
+            <div class="card">
+                <h2>TOTAL STUDENTS</h2>
+                <p id="totalStudents">0</p>
+            </div>
+            <div class="card">
+                <h2>COURSE STATUS</h2>
+                <div id="coursestatus"></div>
+            </div>
+        </div>
+               <input
+            type="text"
+            id="search"
+            placeholder="Search students using their details..."
+        >
+                <form id="studentForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Student Name"
+                required
+            >
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Student Email"
+                required
+            >
+            <input
+                type="text"
+                id="phone"
+                placeholder="Enter Phone Number"
+                required
+            >
+            <input
+                type="text"
+                id="course"
+                placeholder="Enter Student Courses"
+                required
+            >
+            <button type="submit" id="submitBtn">
+                Add Student
+            </button>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Course</th>
+                    <th>Enrolled On</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+    <script src="static/style.js"></script>
+</body>
+</html>
